@@ -1,8 +1,4 @@
-# Hazza Abdullah's Portfolio Website
 
-A modern, responsive personal portfolio website built with HTML, CSS, and JavaScript. This website showcases my skills, projects, and professional journey as an Emirati IT specialist with aspirations to become a pilot.
-
-## 🌟 Features
 
 # Hamad aref ali's Portfolio Website
 
