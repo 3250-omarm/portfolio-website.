@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure Channel | Hamad aref ali</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="logo">
+          <h1>Hamad aref ali</h1>
+          <span class="logo-subtitle"
+            >Cybersecurity Specialist & Ethical Hacker</span
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <button
+          class="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="about.html">Mission Profile</a></li>
+          <li><a href="projects.html">Arsenal</a></li>
+          <li><a href="contact.html" class="active">Secure Channel</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Contact Hero Section -->
+      <section class="contact-hero">
+        <div class="container">
+          <h2>Secure Channel</h2>
+          <p class="section-subtitle">
+            Establish a connection for mission critical inquiries
+          </p>
+        </div>
+      </section>
+
+      <!-- Contact Content Section -->
+      <section class="contact-content">
+        <div class="container">
+          <div class="contact-grid">
+            <!-- Contact Info -->
+            <div class="contact-info">
+              <h3>Communication Nodes</h3>
+              <p>
+                Interested in a security audit, collaboration on an open-source
+                defense tool, or just want to discuss the latest threat vectors?
+                Use the form or reachable nodes below.
+              </p>
+
+              <div class="info-items">
+                <div class="info-item">
+                  <i class="fas fa-envelope"></i>
+                  <div>
+                    <h4>Secure Email</h4>
+                    <p>hamad.aref@email.com</p>
+                    <small>PGP Key available on request</small>
+                  </div>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <h4>Operational Base</h4>
+                    <p>Dubai, United Arab Emirates</p>
+                    <p>Node: DXB-SEC-01</p>
+                  </div>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-shield-alt"></i>
+                  <div>
+                    <h4>Encrypted Chat</h4>
+                    <p>Signal: @hamad.sec.01</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-social">
+                <h4>Social Grid</h4>
+                <div class="social-links">
+                  <a
+                    href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="LinkedIn"
+                  >
+                    <i class="fab fa-linkedin-in"></i>
+                  </a>
+                  <a
+                    href="https://github.com"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="GitHub"
+                  >
+                    <i class="fab fa-github"></i>
+                  </a>
+                  <a
+                    href="https://twitter.com"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Twitter"
+                  >
+                    <i class="fab fa-x-twitter"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="security-note">
+                <i class="fas fa-info-circle"></i>
+                <p>
+                  <strong>Security Note:</strong> All communications via this
+                  channel are subject to automated monitoring for malicious
+                  injection attempts. Please refrain from sending sensitive
+                  credentials through this form.
+                </p>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+              <form id="contactForm" novalidate>
+                <div class="form-group">
+                  <label for="name">Identifier (Name)</label>
+                  <input type="text" id="name" name="name" required />
+                  <span class="error-message" id="nameError"
+                    >Identification required.</span
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Return Node (Email)</label>
+                  <input type="email" id="email" name="email" required />
+                  <span class="error-message" id="emailError"
+                    >Valid return node required.</span
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="subject">Mission Subject</label>
+                  <select id="subject" name="subject">
+                    <option value="audit">Security Audit</option>
+                    <option value="collaboration">Arsenal Collaboration</option>
+                    <option value="general">General Intel</option>
+                    <option value="other">Other Directive</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Transmission Details</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="newsletter" name="newsletter" />
+                    <span class="checkmark"></span>
+                    Subscribe to my newsletter for updates on new projects
+                  </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit">
+                  <i class="fas fa-paper-plane"></i>
+                  Send Message
+                </button>
+
+                <div id="formStatus" class="form-status"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Additional Contact Methods -->
+      <section class="additional-contact">
+        <div class="container">
+          <h3>Alternative Channels</h3>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <i class="fas fa-comments"></i>
+              <h4>Threat Discussions</h4>
+              <p>
+                For security consultations, vulnerability disclosures, or
+                technical deep-dives, reach out via the secure grid.
+              </p>
+            </div>
+            <div class="contact-method">
+              <i class="fas fa-video"></i>
+              <h4>Secure Briefings</h4>
+              <p>
+                Available for encrypted video consultations to discuss
+                architecture hardening, incident response training, or career
+                path coaching.
+              </p>
+            </div>
+            <div class="contact-method">
+              <i class="fas fa-coffee"></i>
+              <h4>Local Operations</h4>
+              <p>
+                Operating out of Dubai. Available for on-site security
+                assessments and technical meetups in the region.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Response Time Info -->
+      <section class="response-info">
+        <div class="container">
+          <div class="response-card">
+            <i class="fas fa-clock"></i>
+            <h4>Transmission Latency</h4>
+            <p>
+              I typically respond to transmissions within 12-24 hours. For
+              critical security incidents requiring immediate attention, please
+              use the Signal channel for faster routing.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Hamad aref ali</h3>
+            <p>Securing the digital frontier, one mission at a time.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Intelligence Links</h4>
+            <ul>
+              <li><a href="index.html">Dashboard</a></li>
+              <li><a href="about.html">Mission Profile</a></li>
+              <li><a href="projects.html">Arsenal</a></li>
+              <li><a href="contact.html">Secure Channel</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>External Comm Nodes</h4>
+            <div class="footer-social">
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://tiktok.com"
+                target="_blank"
+                rel="noopener"
+                aria-label="TikTok"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Hamad aref ali. Operational Security Guaranteed.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
